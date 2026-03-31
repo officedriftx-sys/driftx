@@ -90,11 +90,11 @@ const Navbar: React.FC = () => {
 
             {/* CTA Button */}
             <a
-              href="#contact"
+              href="https://driftx-event-options.vercel.app/"
               className="bg-drift-green hover:bg-drift-green/90 text-black px-6 py-2.5 rounded-sm font-bold text-[11px] tracking-widest flex items-center gap-2 group transition-all transform skew-x-[-12deg]"
             >
               <span className="skew-x-[12deg] flex items-center gap-2">
-                BOOK EVENT
+                BUY TICKETS
                 <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </span>
             </a>

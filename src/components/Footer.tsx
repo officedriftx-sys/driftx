@@ -40,8 +40,9 @@ const Footer: React.FC = () => {
 
           <div className="text-center md:text-right">
             <p className="text-sm font-bold mb-2">office.driftx@gmail.com</p>
-            <p className="text-sm font-bold text-gray-500">+91 9317097380</p>
-            <p className="text-sm font-bold text-gray-500">Phagwara, Punjab</p>
+            <p className="text-sm font-bold text-gray-500">+91 9682842872</p>
+            <p className="text-xs text-gray-500">Tanishq Upmanu</p>
+            <p className="text-xs text-gray-500">Shiv Puri Buxar, Barhampur, Bihar 802101</p>
           </div>
         </div>
 
@@ -50,14 +51,6 @@ const Footer: React.FC = () => {
             &copy; 2026 DRIFTX EXPERIENCE LTD. ALL RIGHTS RESERVED.
 
           </p>
-          <a
-            href="https://dinestx.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[10px] tracking-[0.2em] font-black text-gray-800 hover:text-drift-orange uppercase transition-colors"
-          >
-            Developed by Dinestx Services
-          </a>
         </div>
       </div>
     </footer>
